@@ -1,0 +1,12 @@
+# MSIFT reproduction
+# torch/torchvision 请按 CUDA 版本单独安装，见 README
+einops>=0.7
+PyWavelets>=1.4
+numpy>=1.24,<2.3
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+tqdm>=4.65
+pillow>=10.0
+opencv-python>=4.8
